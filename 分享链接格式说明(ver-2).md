@@ -31,7 +31,7 @@ v2rayN/v2rayN/v2rayN/Mode/VmessQRCode.cs
 * path:path
 1. 1)ws path
 1. 2)h2 path
-1. 3)QUIC key
+1. 3)QUIC key/Kcp seed
   
 * tls：底层传输安全（tls)
  
