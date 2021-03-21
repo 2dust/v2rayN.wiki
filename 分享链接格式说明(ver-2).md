@@ -15,7 +15,7 @@ v2rayN/v2rayN/v2rayN/Mode/VmessQRCode.cs
 > "type": "none",  
 > "host": "www.bbb.com",  
 > "path": "/",  
-> "tls": "tls"
+> "tls": "tls",
 > "sni": "www.ccc.com"  
 > }  
   
