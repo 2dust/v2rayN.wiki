@@ -34,7 +34,7 @@ v2rayN/v2rayN/v2rayN/Mode/VmessQRCode.cs
 
 1. 1)http(tcp)->host中间逗号(,)隔开
 1. 2)ws->host
-1. 3)h2vhost
+1. 3)h2->host
 1. 4)QUIC->securty
 
 * path: path
