@@ -32,16 +32,16 @@ v2rayN/v2rayN/v2rayN/Mode/VmessQRCode.cs
 * type: 伪装类型(none\http\srtp\utp\wechat-video) *tcp or kcp or QUIC  
 * host: 伪装的域名  
 
-1. 1)http host中间逗号(,)隔开
-1. 2)ws host
-1. 3)h2 host
-1. 4)QUIC securty
+1. 1)http(tcp)->host中间逗号(,)隔开
+1. 2)ws->host
+1. 3)h2vhost
+1. 4)QUIC->securty
 
 * path: path
-1. 1)ws path
-1. 2)h2 path
-1. 3)QUIC key/Kcp seed
-1. 4)grpc serviceName
+1. 1)ws->path
+1. 2)h2->path
+1. 3)QUIC->key/Kcp->seed
+1. 4)grpc->serviceName
   
 * tls: 底层传输安全(tls)
 * sni: serverName
