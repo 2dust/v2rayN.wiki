@@ -7,6 +7,7 @@
 - `pac.txt`：`Windows `系统代理脚本，可以修改，修改前请先Google文档格式
 - `config.json` `configPre.json` `configSpeedtest.json`：这三个文件是App运行自动产生的配置文件，无法修改，不要修改
 - `Mixin.yaml`：此文件是`mihomo`的Mixin文件，可以修改，前提是要理解文档格式 
+- 其他以GUID为文件名的文件：这些自定义配置文件，可以修改，可以从App中打开编辑
 
 
  
