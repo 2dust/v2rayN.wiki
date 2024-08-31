@@ -7,7 +7,17 @@
 - `pac.txt`：`Windows `系统代理脚本，可以修改，修改前请先Google文档格式
 - `config.json` `configPre.json` `configSpeedtest.json`：这三个文件是App运行自动产生的配置文件，无法修改，不要修改
 - `Mixin.yaml`：此文件是`mihomo`的Mixin文件，可以修改，前提是要理解文档格式 
-- 其他以GUID为文件名的文件：这些自定义配置文件，可以修改，可以从App中打开编辑
+- 其他以GUID为文件名的文件：这些是自定义配置文件，可以修改，请从App中打开编辑
 
+## `guiNConfig.json`
 
- 
+* 修改此文件时要先退出本App，修改保存后再运行；App界面上能设置的不会写
+* `kcpItem`：*Ray-core参数，[文档说明](https://xtls.github.io/config/transports/mkcp.html)
+* `grpcItem`：*Ray-core参数，[文档说明](https://xtls.github.io/config/transports/grpc.html)
+* `mainColumnItem`：App界面参数，存储服务器界面的列表属性
+> * `Name`：列名称
+> * `Width`：列宽度，设为`-1`则不显示
+> * `Index`：顺序
+* `mux4RayItem`：*Ray-core参数，[文档说明](https://xtls.github.io/config/outbound.html#muxobject)
+* `mux4SboxItem`：sing-box-core参数，[文档说明](https://sing-box.sagernet.org/zh/configuration/shared/multiplex/)
+
