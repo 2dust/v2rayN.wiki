@@ -1,6 +1,6 @@
 ## 分享的链接（二维码）格式：vmess://(Base64编码的json格式服务器数据
 
-v2rayN/v2rayN/v2rayN/Mode/VmessQRCode.cs
+.../Modes/VmessQRCode.cs
 
 ### json数据如下
 ```json
