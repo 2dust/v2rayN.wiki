@@ -20,4 +20,5 @@
 > * `Index`：顺序
 * `Mux4RayItem`：*Ray-core参数，[文档说明](https://xtls.github.io/config/outbound.html#muxobject)
 * `Mux4SboxItem`：sing-box-core参数，[文档说明](https://sing-box.sagernet.org/zh/configuration/shared/multiplex/)
+* `DefIEProxyExceptions`：Windows系统的系统代理`例外`默认值；注意每个值都用分号(;)隔开
 
