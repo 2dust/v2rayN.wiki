@@ -16,6 +16,9 @@
 ### Linux x64
 - `v2rayN-linux-64.zip`  包含部分Core文件；独立包
 
+### Linux arm64
+- `v2rayN-linux-arm64.zip`  包含部分Core文件；独立包
+
 
 ## 发布文件介绍 (v6.x)
 
