@@ -18,6 +18,12 @@
 
 ### Linux arm64
 - `v2rayN-linux-arm64.zip`  包含部分Core文件；独立包
+### 支持的Linux发行版
+```
+Debian 9+
+Ubuntu 16.04+
+Fedora 30+
+```
 
 
 ## 发布文件介绍 (v6.x)
