@@ -2,7 +2,6 @@
 ## V2ray
 - Xray core [https://github.com/XTLS/Xray-core/releases](https://github.com/XTLS/Xray-core/releases)
 - v2fly core [https://github.com/v2fly/v2ray-core/releases](https://github.com/v2fly/v2ray-core/releases)
-- SagerNet core [https://github.com/SagerNet/v2ray-core/releases](https://github.com/SagerNet/v2ray-core/releases)
 
 ## Clash
 - mihomo core [https://github.com/MetaCubeX/mihomo/releases](https://github.com/MetaCubeX/mihomo/releases)
