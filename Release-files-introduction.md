@@ -36,5 +36,5 @@ Fedora 30+
 - `v2rayN-macos-arm64.dmg`  不包含Core文件；安装后需要运行：`xattr -cr /Applications/v2rayN.app`
 ### 支持的macOS 版本
 ```
-macOS 10.14+
+macOS 11+
 ```
