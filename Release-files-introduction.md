@@ -3,8 +3,9 @@
 ## 说明
 1. 独立包：不需要安装[Microsoft .NET 8.0 Desktop Runtime]
 1. 非独立包：需要安装[Microsoft .NET 8.0 Desktop Runtime]
-1. 第一次下载了`不包含Core文件`的包解压或安装后，运行后`打开存储所在位置`，可拷贝相同系统架构的`包含Core文件.zip`中的`bin文件夹`
-
+1. 第一次下载了`不包含Core文件`的包安装后，
+从[这里](https://github.com/2dust/v2rayN-core-bin)拷贝相同系统架构的`bin文件夹`放入`存储所在位置`
+（运行后点击菜单可`打开存储所在位置`）
 ### Windows x64
 - `v2rayN-windows-64-With-Core.zip`  包含所有Core文件，如您第一次使用请下载此包；非独立包
 - `v2rayN-windows-64.zip`  不包含Core文件；非独立包
