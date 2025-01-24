@@ -1,1 +1,1 @@
-[Wiki首页](https://github.com/2dust/v2rayN/wiki)
+[Wiki Home](https://github.com/2dust/v2rayN/wiki)
