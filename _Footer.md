@@ -1,1 +1,1 @@
-[发布文件介绍](Release-files-introduction)
+[Wiki首页](https://github.com/2dust/v2rayN/wiki)
