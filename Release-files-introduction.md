@@ -53,12 +53,12 @@
     macOS 11+
     ```
 
-### macOS x64
+#### macOS x64
 
 - `v2rayN-macos-64.zip`  执行：`chmod +x v2rayN` 普通用户运行 `./v2rayN` 
 - `v2rayN-macos-64.dmg`  安装后需要运行：`xattr -cr /Applications/v2rayN.app`
 
-### macOS arm64
+#### macOS arm64
 
 - `v2rayN-macos-arm64.zip`  执行：`chmod +x v2rayN` 普通用户运行 `./v2rayN` 
 - `v2rayN-macos-arm64.dmg`  安装后需要运行：`xattr -cr /Applications/v2rayN.app`
