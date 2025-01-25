@@ -1,4 +1,4 @@
-> ### A GUI client for Windows, Linux and macOS, support Xray core and sing-box-core and others
+> #### A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
  
 ## 沟通
 * [常见问题](https://github.com/2dust/v2rayN/wiki/Faq) 页面是查看您的问题是否已被问到的好地方。
