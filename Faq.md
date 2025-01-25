@@ -66,6 +66,10 @@ https://github.com/2dust/v2rayN/discussions/3489
 
 https://github.com/2dust/v2rayN/discussions/6097
 
+### 关于更新 Windows WIN11 24H2 后代理失效的问题解决
+
+https://github.com/2dust/v2rayN/discussions/5795
+
 ### 启用TUN模式问题的统一回复
 
 TUN模式问题很复杂，直接看 issue 和 discussion  
@@ -79,6 +83,10 @@ TUN模式问题很复杂，直接看 issue 和 discussion
 提示内容大部分是因为配置错误或你的配置 Core 已经不支持了；或者就是本地监听端口已被其他应用占用，比如虚拟机。  
 如果自己解决不了，请统一反馈到 https://github.com/2dust/v2rayN/issues/6428
 
+### 能代理游戏 或 加速游戏吗？
 
+能代理游戏，但是不能加速游戏，并且可能需要你折腾路由等。建议购买专业游戏加速器使用。
 
+### 托盘区显示的图标能自己改吗？
 
+可以。在存储文件夹下，放入图标文件 NotifyIcon1.ico 到 NotifyIcon4.ico，就可以自定义托盘图标。会随着系统代理改变而改变。
