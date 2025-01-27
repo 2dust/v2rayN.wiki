@@ -20,11 +20,11 @@
 
 理论上可以。V2rayN 依赖 .NET 8 ，请看微软官方文档 https://learn.microsoft.com/zh-cn/dotnet/core/install/windows  
 相关的 issue 挺多的，搜索 https://github.com/2dust/v2rayN/issues?q=is%3Aissue%20state%3Aclosed%20win7  
-各个核心对 Win7 给出了特殊版本，需要你手动下载后放入 bin 文件夹中
+因为 Golang 最新版本已经停止了支持 Win7 ，所以各个核心对 Win7 给出了特殊版本，需要你手动下载后放入 bin 文件夹中
 
    1. Xray : 下载文件中包含有 win7 的包
-   2. sing-box : 下载文件中包含有 Windows go120 的包
-   3. mihomo : 下载文件中包含有 Windows legacy 的包
+   2. sing-box : 下载文件中包含有 Windows legacy 的包
+   3. mihomo : 下载文件中包含有 Windows go120 的包
 
 
 ### 为什么 Windows 自动配置系统代理模式下系统代理中只有HTTP代理而没有SOCKS代理 
