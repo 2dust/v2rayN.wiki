@@ -19,3 +19,5 @@
 - naiveproxy core [https://github.com/klzgrad/naiveproxy/releases](https://github.com/klzgrad/naiveproxy/releases)
 - tuic core [https://github.com/EAimTY/tuic/releases](https://github.com/EAimTY/tuic/releases)
 - juicity core [https://github.com/juicity/juicity/releases](https://github.com/juicity/juicity/releases)
+- brook core [https://github.com/txthinking/brook/releases](https://github.com/txthinking/brook/releases)
+- overtls core [https://github.com/ShadowsocksR-Live/overtls/releases](https://github.com/ShadowsocksR-Live/overtls/releases)
