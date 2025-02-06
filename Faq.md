@@ -4,8 +4,8 @@
 ### 反馈问题时，开发者需要的日志从哪里找到？
 
 反馈问题时应该在重现之前，先把原来的日志删除，重现后再把详细步骤和日志提交。
-问题分为 V2rayN 问题 和 核心问题两种，所以日志也对应的有两种：
-1. V2rayN 问题：比如界面操作，设置，测速，检查更新等，日志存放在 guiLogs 文件夹。
+问题分为 v2rayN 问题 和 核心问题两种，所以日志也对应的有两种：
+1. v2rayN 问题：比如界面操作，设置，测速，检查更新等，日志存放在 guiLogs 文件夹。
 2. 核心问题：日志显示在主界面信息栏中，可以复制出来。
 
 ### 支持开启多个代理服务吗？
@@ -18,7 +18,7 @@
 
 ### 在 Windows 7 / Win7 下能使用吗？
 
-理论上可以。V2rayN 依赖 .NET 8 ，请看微软官方文档 https://learn.microsoft.com/zh-cn/dotnet/core/install/windows  
+理论上可以。v2rayN 依赖 .NET 8 ，请看微软官方文档 https://learn.microsoft.com/zh-cn/dotnet/core/install/windows  
 相关的 issue 挺多的，搜索 https://github.com/2dust/v2rayN/issues?q=is%3Aissue%20state%3Aclosed%20win7  
 因为 Golang 最新版本已经停止了支持 Win7 ，所以各个核心对 Win7 给出了特殊版本，需要你手动下载后放入 bin 文件夹中
 
