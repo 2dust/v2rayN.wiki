@@ -37,11 +37,13 @@
 
 - `v2rayN-linux-64.zip`  执行： `chmod +x v2rayN` 普通用户运行 `./v2rayN` 
 - `v2rayN-linux-64.deb`  安装：`sudo dpkg -i v2rayN-linux-64.deb`
+- `v2rayN-linux-64.AppImage`
 
 #### Linux arm64
 
 - `v2rayN-linux-arm64.zip`  执行： `chmod +x v2rayN` 普通用户运行 `./v2rayN` 
 - `v2rayN-linux-arm64.deb`  安装：`sudo dpkg -i v2rayN-linux-arm64.deb`
+- `v2rayN-linux-arm64.AppImage`
 
 
 ### macOS
