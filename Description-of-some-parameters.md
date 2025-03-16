@@ -27,3 +27,4 @@
 * `Fragment4RayItem`：Xray-core 参数，[文档说明](https://xtls.github.io/config/outbounds/freedom.html)
 * `GuiItem -> EnableLog`：本 App 的开启日志开关，默认是`true`，可改为 `false`
 * `ClashUIItem -> EnableMixinContent`：是否启用 Clash 系 Mixin 功能，默认是 `false`，可改为 `true`
+* `HysteriaItem -> HopInterval`：端口跳跃间隔，单位秒
