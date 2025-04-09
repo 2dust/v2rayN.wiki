@@ -7,7 +7,7 @@
 
 ### guiConfigs 文件夹文件说明
 
-- `guiNDB.db`：服务器等大数据存储数据库，请不要修改
+- `guiNDB.db`：配置文件等大数据存储数据库，请不要修改
 - `guiNConfig.json`：参数存储文件，json 格式，修改此文件时要先退出本 App，修改保存后再运行
 - `pac.txt`：`Windows `系统代理脚本，可以修改，修改前请先 Google 文档格式
 - `Mixin.yaml`：此文件是`mihomo`的 Mixin 文件，可以修改，前提是要理解文档格式 
@@ -18,7 +18,7 @@
 * 修改此文件时要先退出本 App，修改保存后再运行；App 界面上能设置的不会写
 * `KcpItem`：Xray-core 参数，[文档说明](https://xtls.github.io/config/transports/mkcp.html)
 * `GrpcItem`：Xray-core 参数，[文档说明](https://xtls.github.io/config/transports/grpc.html)
-* `MainColumnItem`：App 界面参数，存储服务器界面的列表属性
+* `MainColumnItem`：App 界面参数，存储配置文件界面的列表属性
   - `Name`：列名称
   - `Width`：列宽度，设为`-1`则不显示
   - `Index`：顺序
