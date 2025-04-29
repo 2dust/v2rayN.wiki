@@ -21,3 +21,8 @@
 - juicity core [https://github.com/juicity/juicity/releases](https://github.com/juicity/juicity/releases)
 - brook core [https://github.com/txthinking/brook/releases](https://github.com/txthinking/brook/releases)
 - overtls core [https://github.com/ShadowsocksR-Live/overtls/releases](https://github.com/ShadowsocksR-Live/overtls/releases)
+
+### GEO
+
+- https://github.com/Loyalsoldier/v2ray-rules-dat
+- https://github.com/2dust/sing-box-rules
