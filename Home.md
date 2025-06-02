@@ -1,6 +1,7 @@
 > #### A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
- 
+
 ## 沟通
+
 * [常见问题](https://github.com/2dust/v2rayN/wiki/Faq) 页面是查看您的问题是否已被问到的好地方。
 * 如果您需要帮助，请在 [GitHub Discussions](https://github.com/2dust/v2rayN/discussions) 中提问。
 * 如果您发现错误或有功能请求，请 [提交 issue](https://github.com/2dust/v2rayN/issues/new)。
@@ -21,4 +22,3 @@
 * [未做界面设置的参数说明](Description-of-some-parameters)
 * [VMess 分享链接说明](Description-of-VMess-share-link)
 * [v2rayN 订阅功能说明](Description-of-subscription)
- 
