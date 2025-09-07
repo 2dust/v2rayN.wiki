@@ -29,9 +29,10 @@
 1. 非`zip`格式包为安装版，存储文件位置为系统规定的用户文件中
 2. 支持的发行版
     ```
-    Debian 9+
-    Ubuntu 16.04+
-    Fedora 30+
+    Debian 12 +
+    Ubuntu 22.04 +
+    Fedora 36 +
+    Redhat 9 +
     ```
 
 #### Linux x64
