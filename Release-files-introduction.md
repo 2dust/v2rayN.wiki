@@ -38,14 +38,16 @@
 #### Linux x64
 
 - `v2rayN-linux-64.zip`  执行： `chmod +x v2rayN` 普通用户运行 `./v2rayN`
-- `v2rayN-linux-64.deb`  安装：`sudo dpkg -i v2rayN-linux-64.deb` ，无法使用内置检查更新升级版本
-- `v2rayN-linux-64.AppImage` 无法使用内置检查更新升级版本
+- `v2rayN-linux-x64.deb`  安装：`sudo apt install -y v2rayN-linux-x64.deb` 
+- `v2rayN-linux-rhel-x64.rpm`  安装：`sudo dnf install -y v2rayN-linux-rhel-x64.rpm` 
+
 
 #### Linux arm64
 
 - `v2rayN-linux-arm64.zip`  执行： `chmod +x v2rayN` 普通用户运行 `./v2rayN`
-- `v2rayN-linux-arm64.deb`  安装：`sudo dpkg -i v2rayN-linux-arm64.deb` ，无法使用内置检查更新升级版本
-- `v2rayN-linux-arm64.AppImage` 无法使用内置检查更新升级版本
+- `v2rayN-linux-arm64.deb`  安装：`sudo apt install -y v2rayN-linux-arm64.deb` 
+- `v2rayN-linux-rhel-arm64.rpm`  安装：`sudo dnf install -y v2rayN-linux-rhel-arm64.rpm` 
+ 
 
 ### macOS
 
