@@ -26,6 +26,15 @@
 2. sing-box : 下载文件中包含有 Windows legacy 的包
 3. mihomo : 下载文件中包含有 Windows go120 的包
 
+### 在 Windows arm64 下能使用吗？
+
+理论上可以，但是 windows 对 arm64 的支持一直不好，所以并不能保证一定能用。
+请参考 issue https://github.com/2dust/v2rayN/issues/7850  
+
+1. [Windows 11 版本 24H2 支持的处理器 ](https://learn.microsoft.com/zh-cn/windows-hardware/design/minimum/supported/windows-11-24h2-supported-qualcomm-processors)
+2. [Windows 11 版本 25H2 支持的处理器](https://learn.microsoft.com/zh-cn/windows-hardware/design/minimum/supported/windows-11-25h2-supported-qualcomm-processors)
+
+
 ### 为什么 Windows 自动配置系统代理模式下系统代理中只有HTTP代理而没有SOCKS代理
 
 Windows 的系统代理正常只能配置HTTP代理，不支持SOCKS5代理但是支持SOCKS4代理。
