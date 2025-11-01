@@ -21,6 +21,7 @@
 
 #### Windows arm64
 
+- [在 Windows arm64 下能使用吗？](https://github.com/2dust/v2rayN/wiki/Faq#%E5%9C%A8-windows-arm64-%E4%B8%8B%E8%83%BD%E4%BD%BF%E7%94%A8%E5%90%97)
 - `v2rayN-windows-arm64.zip` WPF实现的界面，需要安装 [Microsoft .NET 8.0 Desktop Runtime]
 - `v2rayN-windows-arm64-desktop.zip` Avalonia UI 实现的界面
 
