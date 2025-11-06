@@ -21,4 +21,5 @@
 * [常见问题](Faq)
 * [未做界面设置的参数说明](Description-of-some-parameters)
 * [VMess 分享链接说明](Description-of-VMess-share-link)
+* [VLESS 分享链接说明](Description-of-VLESS-share-link)
 * [v2rayN 订阅功能说明](Description-of-subscription)
