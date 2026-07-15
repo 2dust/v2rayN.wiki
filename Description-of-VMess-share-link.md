@@ -20,7 +20,10 @@ JSON 数据如下
     "tls": "tls",
     "sni": "www.ccc.com",
     "alpn": "h2",
-    "fp": "chrome"
+    "fp": "chrome",
+    "insecure": "0",
+    "vcn": "www.ddd.com",
+    "pcs": "EFF1E3EE7D5..."
 }
 ```
 ### 属性详细说明
@@ -51,3 +54,6 @@ JSON 数据如下
 * sni: serverName
 * alpn: `h2,http/1.1`
 * fp: fingerprint
+* insecure: 是否允许不安全的连接(0\1)
+* vcn: 验证叶子证书的域名
+* pcs: 证书指纹
