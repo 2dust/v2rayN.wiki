@@ -31,7 +31,7 @@
 3. 支持的发行版
     ```
     Debian 12 +
-    Ubuntu 22.04 +
+    Ubuntu 24.04 +
     Fedora 36 +
     Redhat 9 +
     ```
